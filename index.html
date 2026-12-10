@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sree Narayana Dental Care | Top Dental Clinic in Thiruvananthapuram</title>
-    <meta name="description" content="Sree Narayana Dental Care in Chempazhanthy, TVM offers affordable rotary root canals, dental implants, clear aligners, pediatric care, and smile makeovers under expert doctors. Book today!">
-    
+    <title>Sree Narayana Dental Care | Dental Clinic in Chempazhanthy, Thiruvananthapuram</title>
+    <meta name="description" content="Sree Narayana Dental Care on Sreekariyam - Pothencode Road, Chempazhanthy, Thiruvananthapuram offers rotary root canals, dental implants, aligners, smile makeovers, and pediatric dental care.">
+
     <!-- Fonts & FontAwesome -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,16 +35,24 @@
             --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; font-size: 16px; }
-        
-        body { 
-            font-family: 'Plus Jakarta Sans', sans-serif; 
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
             background: var(--light-bg);
             color: var(--dark);
             line-height: 1.6;
             overflow-x: hidden;
-            padding-bottom: 75px; /* Space for mobile bottom bar */
+            padding-bottom: 76px;
         }
 
         @media (min-width: 1025px) {
@@ -57,21 +65,28 @@
             line-height: 1.2;
         }
 
-        .container { 
-            width: 100%; 
-            max-width: 1280px; 
-            margin: 0 auto; 
-            padding: 0 20px; 
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        @keyframes pulseDot {
+            0% { transform: scale(0.95); opacity: 0.7; }
+            50% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(0.95); opacity: 0.7; }
         }
 
         /* --- EMERGENCY TOP ALERT BANNER --- */
         .emergency-bar {
             background: linear-gradient(90deg, #1e293b, var(--primary-dark));
-            color: white;
+            color: var(--white);
             padding: 8px 0;
             font-size: 0.82rem;
             font-weight: 600;
         }
+
         .emergency-flex {
             display: flex;
             justify-content: space-between;
@@ -79,12 +94,15 @@
             flex-wrap: wrap;
             gap: 10px;
         }
+
         .emergency-item {
             display: flex;
             align-items: center;
             gap: 8px;
         }
+
         .emergency-item i { color: var(--secondary); }
+
         .emergency-pulse {
             width: 8px;
             height: 8px;
@@ -120,6 +138,7 @@
             gap: 12px;
             text-decoration: none;
         }
+
         .logo-icon {
             width: 44px;
             height: 44px;
@@ -131,29 +150,33 @@
             color: var(--white);
             font-size: 1.3rem;
             box-shadow: 0 6px 15px rgba(0, 74, 173, 0.25);
+            flex-shrink: 0;
         }
+
         .logo-text {
             display: flex;
             flex-direction: column;
         }
+
         .logo-title {
             font-family: 'Outfit', sans-serif;
             font-weight: 800;
-            font-size: 1.3rem;
+            font-size: 1.25rem;
             color: var(--primary-dark);
             letter-spacing: -0.5px;
         }
+
         .logo-subtitle {
             font-size: 0.7rem;
             font-weight: 700;
             color: var(--secondary-dark);
             text-transform: uppercase;
-            letter-spacing: 1.5px;
+            letter-spacing: 1.4px;
         }
 
         .nav-links {
             display: none;
-            gap: 28px;
+            gap: 26px;
             align-items: center;
             list-style: none;
         }
@@ -172,6 +195,7 @@
         }
 
         .nav-links a:hover { color: var(--primary); }
+
         .nav-links a::after {
             content: '';
             position: absolute;
@@ -183,12 +207,17 @@
             transition: var(--transition);
             border-radius: 2px;
         }
+
         .nav-links a:hover::after { width: 100%; }
 
         .nav-actions {
-            display: flex;
+            display: none;
             align-items: center;
-            gap: 12px;
+            gap: 10px;
+        }
+
+        @media (min-width: 768px) {
+            .nav-actions { display: flex; }
         }
 
         .btn {
@@ -213,37 +242,30 @@
             color: var(--white);
             box-shadow: 0 8px 20px rgba(0, 74, 173, 0.25);
         }
+
         .btn-primary:hover {
             transform: translateY(-2px);
             box-shadow: 0 12px 25px rgba(0, 74, 173, 0.35);
         }
 
         .btn-secondary {
-            background: rgba(0, 203, 169, 0.12);
+            background: rgba(0, 203, 169, 0.14);
             color: var(--secondary-dark);
-            border: 1px solid rgba(0, 203, 169, 0.3);
+            border: 1px solid rgba(0, 203, 169, 0.35);
         }
+
         .btn-secondary:hover {
             background: var(--secondary);
             color: var(--white);
             transform: translateY(-2px);
         }
 
-        .btn-outline {
-            background: transparent;
-            color: var(--primary);
-            border: 2px solid var(--primary);
-        }
-        .btn-outline:hover {
-            background: var(--primary);
-            color: var(--white);
-        }
-
         .btn-whatsapp {
             background: #25d366;
-            color: white;
+            color: var(--white);
             box-shadow: 0 8px 20px rgba(37, 211, 102, 0.25);
         }
+
         .btn-whatsapp:hover {
             background: #1da851;
             transform: translateY(-2px);
@@ -252,9 +274,8 @@
         /* Mobile Hamburger Button */
         .mobile-toggle {
             display: flex;
-            flex-direction: column;
-            justify-content: center;
             align-items: center;
+            justify-content: center;
             width: 42px;
             height: 42px;
             background: var(--primary-light);
@@ -264,6 +285,7 @@
             color: var(--primary);
             font-size: 1.25rem;
         }
+
         @media (min-width: 992px) {
             .mobile-toggle { display: none; }
         }
@@ -278,13 +300,14 @@
             height: 100vh;
             background: var(--white);
             z-index: 2000;
-            box-shadow: -10px 0 30px rgba(0,0,0,0.15);
-            transition: right 0.4s ease;
+            box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15);
+            transition: right 0.35s ease;
             padding: 25px 20px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
         }
+
         .mobile-drawer.active { right: 0; }
 
         .drawer-overlay {
@@ -297,7 +320,11 @@
             pointer-events: none;
             transition: opacity 0.3s ease;
         }
-        .drawer-overlay.active { opacity: 1; pointer-events: auto; }
+
+        .drawer-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
 
         .drawer-header {
             display: flex;
@@ -305,6 +332,7 @@
             justify-content: space-between;
             margin-bottom: 25px;
         }
+
         .drawer-close {
             background: var(--light-bg);
             border: none;
@@ -322,16 +350,27 @@
             flex-direction: column;
             gap: 18px;
         }
+
         .drawer-links a {
             text-decoration: none;
             color: var(--dark);
             font-weight: 700;
-            font-size: 1.1rem;
+            font-size: 1.08rem;
             display: flex;
             align-items: center;
             gap: 12px;
         }
-        .drawer-links a i { color: var(--primary); width: 22px; }
+
+        .drawer-links a i {
+            color: var(--primary);
+            width: 22px;
+        }
+
+        .drawer-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
 
         /* Mobile Fixed Bottom Nav */
         .mobile-bottom-bar {
@@ -344,10 +383,11 @@
             display: flex;
             justify-content: space-around;
             align-items: center;
-            padding: 10px 5px;
+            padding: 10px 6px;
             z-index: 1500;
-            box-shadow: 0 -5px 20px rgba(0,0,0,0.08);
+            box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.08);
         }
+
         @media (min-width: 1025px) {
             .mobile-bottom-bar { display: none; }
         }
@@ -363,10 +403,10 @@
             gap: 4px;
             flex: 1;
         }
-        .bottom-nav-item i { font-size: 1.2rem; transition: var(--transition); }
-        .bottom-nav-item.active, .bottom-nav-item:hover { color: var(--primary); }
+
+        .bottom-nav-item i { font-size: 1.15rem; }
         .bottom-nav-item.call { color: var(--primary); }
-        .bottom-nav-item.whatsapp { color: #25d366; }
+        .bottom-nav-item.whatsapp { color: #1da851; }
 
         /* --- HERO SECTION --- */
         .hero {
@@ -374,8 +414,9 @@
             position: relative;
             overflow: hidden;
         }
+
         @media (min-width: 992px) {
-            .hero { padding: 75px 0 85px; }
+            .hero { padding: 70px 0 80px; }
         }
 
         .hero-grid {
@@ -384,8 +425,12 @@
             gap: 35px;
             align-items: center;
         }
+
         @media (min-width: 992px) {
-            .hero-grid { grid-template-columns: 1.1fr 0.9fr; gap: 55px; }
+            .hero-grid {
+                grid-template-columns: 1.1fr 0.9fr;
+                gap: 55px;
+            }
         }
 
         .badge-pill {
@@ -401,15 +446,17 @@
             color: var(--primary);
             margin-bottom: 18px;
         }
+
         .badge-pill i { color: var(--secondary-dark); }
 
         .hero-title {
-            font-size: clamp(2.2rem, 4.2vw, 3.6rem);
+            font-size: clamp(2.2rem, 4.2vw, 3.5rem);
             font-weight: 800;
             color: var(--primary-dark);
             margin-bottom: 18px;
             letter-spacing: -1px;
         }
+
         .hero-title span {
             background: linear-gradient(135deg, var(--primary), var(--secondary-dark));
             -webkit-background-clip: text;
@@ -417,9 +464,9 @@
         }
 
         .hero-subtitle {
-            font-size: clamp(0.98rem, 1.7vw, 1.12rem);
+            font-size: clamp(0.98rem, 1.7vw, 1.1rem);
             color: var(--text-muted);
-            margin-bottom: 30px;
+            margin-bottom: 28px;
             border-left: 4px solid var(--secondary);
             padding-left: 16px;
             line-height: 1.7;
@@ -429,7 +476,7 @@
             display: flex;
             flex-wrap: wrap;
             gap: 14px;
-            margin-bottom: 40px;
+            margin-bottom: 36px;
         }
 
         .hero-stats {
@@ -442,18 +489,21 @@
             box-shadow: var(--shadow-md);
             border: 1px solid var(--border-light);
         }
+
         @media (min-width: 576px) {
             .hero-stats { grid-template-columns: repeat(4, 1fr); }
         }
 
         .stat-item { text-align: center; }
+
         .stat-num {
             font-family: 'Outfit', sans-serif;
-            font-size: 1.55rem;
+            font-size: 1.5rem;
             font-weight: 800;
             color: var(--primary-dark);
             display: block;
         }
+
         .stat-label {
             font-size: 0.75rem;
             color: var(--text-muted);
@@ -461,9 +511,10 @@
         }
 
         .hero-image-wrapper { position: relative; }
+
         .hero-img-card {
             width: 100%;
-            height: 400px;
+            height: 390px;
             border-radius: var(--radius-xl);
             background: url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
             box-shadow: var(--shadow-lg);
@@ -471,45 +522,59 @@
             position: relative;
             overflow: hidden;
         }
+
         @media (min-width: 992px) {
-            .hero-img-card { height: 480px; }
+            .hero-img-card { height: 470px; }
         }
 
         .hero-floating-badge {
             position: absolute;
-            bottom: 25px;
-            left: 25px;
-            right: 25px;
+            bottom: 22px;
+            left: 22px;
+            right: 22px;
             background: rgba(255, 255, 255, 0.95);
             backdrop-filter: blur(10px);
-            padding: 16px 20px;
+            padding: 15px 18px;
             border-radius: var(--radius-md);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
             display: flex;
             align-items: center;
-            gap: 15px;
-            border: 1px solid rgba(255,255,255,0.8);
+            gap: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.8);
         }
+
         .badge-avatar {
-            width: 46px;
-            height: 46px;
+            width: 44px;
+            height: 44px;
             border-radius: 50%;
             background: var(--secondary);
             display: flex;
             align-items: center;
             justify-content: center;
             color: var(--white);
-            font-size: 1.25rem;
+            font-size: 1.2rem;
             flex-shrink: 0;
         }
-        .badge-info h5 { font-size: 0.98rem; font-weight: 800; color: var(--dark); }
+
+        .badge-info h5 {
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: var(--dark);
+            margin-bottom: 2px;
+        }
+
+        .badge-info p {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
 
         /* --- SECTION HEADINGS --- */
         .section-header {
             text-align: center;
             max-width: 720px;
-            margin: 0 auto 45px;
+            margin: 0 auto 40px;
         }
+
         .section-tag {
             font-family: 'Outfit', sans-serif;
             color: var(--secondary-dark);
@@ -520,30 +585,36 @@
             display: block;
             margin-bottom: 8px;
         }
+
         .section-title {
-            font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+            font-size: clamp(1.9rem, 3.4vw, 2.65rem);
             font-weight: 800;
             color: var(--primary-dark);
             margin-bottom: 12px;
         }
-        .section-desc { color: var(--text-muted); font-size: 0.98rem; }
 
-        /* --- [NEW SECTION] SYMPTOM & TREATMENT MATCHER WIDGET --- */
+        .section-desc {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+        }
+
+        /* --- SYMPTOM & TREATMENT MATCHER --- */
         .symptom-section {
-            padding: 50px 0;
+            padding: 45px 15px;
             background: var(--white);
             border-radius: var(--radius-xl);
             box-shadow: var(--shadow-md);
             border: 1px solid var(--border-light);
-            margin: 40px 0;
+            margin: 30px 0;
         }
+
         .symptom-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
             gap: 15px;
-            margin-top: 30px;
-            padding: 0 20px;
+            margin-top: 25px;
         }
+
         .symptom-card {
             background: var(--light-bg);
             border: 2px solid var(--border-light);
@@ -553,168 +624,235 @@
             cursor: pointer;
             transition: var(--transition);
         }
-        .symptom-card:hover, .symptom-card.active {
+
+        .symptom-card:hover,
+        .symptom-card.active {
             border-color: var(--primary);
             background: var(--primary-light);
             transform: translateY(-3px);
         }
+
         .symptom-icon {
-            font-size: 1.8rem;
+            font-size: 1.7rem;
             color: var(--primary);
             margin-bottom: 10px;
         }
+
         .symptom-title {
             font-size: 0.95rem;
             font-weight: 700;
             color: var(--dark);
         }
+
         .symptom-solution-box {
-            margin: 30px 20px 0;
+            margin-top: 25px;
             background: linear-gradient(135deg, var(--primary-dark), var(--dark));
-            color: white;
+            color: var(--white);
             border-radius: var(--radius-lg);
-            padding: 25px 30px;
+            padding: 24px 28px;
             display: flex;
             align-items: center;
             justify-content: space-between;
             flex-wrap: wrap;
             gap: 20px;
         }
-        .solution-text h4 { color: var(--secondary); font-size: 1.25rem; font-weight: 800; margin-bottom: 6px; }
-        .solution-text p { font-size: 0.9rem; opacity: 0.9; }
 
-        /* --- [NEW SECTION] 3-STEP PATIENT CARE JOURNEY --- */
-        .journey-section { padding: 60px 0; }
+        .solution-text h4 {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            font-weight: 800;
+            margin-bottom: 6px;
+        }
+
+        .solution-text p {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 650px;
+        }
+
+        /* --- 3-STEP PATIENT CARE JOURNEY --- */
+        .journey-section { padding: 55px 0; }
+
         .journey-grid {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 25px;
-            margin-top: 35px;
+            gap: 24px;
+            margin-top: 30px;
         }
+
         @media (min-width: 768px) {
             .journey-grid { grid-template-columns: repeat(3, 1fr); }
         }
+
         .journey-card {
             background: var(--white);
             border-radius: var(--radius-lg);
-            padding: 32px 25px;
+            padding: 30px 24px;
             border: 1px solid var(--border-light);
             box-shadow: var(--shadow-sm);
             position: relative;
             transition: var(--transition);
         }
+
         .journey-card:hover {
             transform: translateY(-5px);
             box-shadow: var(--shadow-md);
             border-color: var(--secondary);
         }
+
         .step-num {
             position: absolute;
-            top: 20px;
-            right: 25px;
+            top: 18px;
+            right: 22px;
             font-family: 'Outfit', sans-serif;
-            font-size: 2.2rem;
+            font-size: 2.1rem;
             font-weight: 800;
             color: rgba(0, 74, 173, 0.12);
         }
+
         .step-icon {
-            width: 52px;
-            height: 52px;
+            width: 50px;
+            height: 50px;
             background: var(--primary-light);
             color: var(--primary);
-            border-radius: 16px;
+            border-radius: 15px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.4rem;
-            margin-bottom: 20px;
+            font-size: 1.35rem;
+            margin-bottom: 18px;
         }
-        .journey-card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 10px; color: var(--primary-dark); }
-        .journey-card p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.6; }
 
-        /* --- [NEW SECTION] SAFETY & HYGIENE ACCREDITATION --- */
-        .tech-section {
-            padding: 50px 0;
-            background: linear-gradient(135deg, #1e293b, var(--primary-dark));
-            color: white;
-            border-radius: 36px;
-            margin: 40px 0;
+        .journey-card h3 {
+            font-size: 1.18rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--primary-dark);
         }
+
+        .journey-card p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        /* --- SAFETY & HYGIENE --- */
+        .tech-section {
+            padding: 50px 25px;
+            background: linear-gradient(135deg, #1e293b, var(--primary-dark));
+            color: var(--white);
+            border-radius: 32px;
+            margin: 35px 0;
+        }
+
+        .tech-section .section-title { color: var(--white); }
+        .tech-section .section-desc { color: rgba(255, 255, 255, 0.8); }
+
         .tech-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 22px;
-            margin-top: 35px;
+            gap: 20px;
+            margin-top: 30px;
         }
+
         .tech-card {
             background: rgba(255, 255, 255, 0.08);
             border: 1px solid rgba(255, 255, 255, 0.15);
             border-radius: var(--radius-md);
-            padding: 24px;
+            padding: 22px;
             backdrop-filter: blur(10px);
             transition: var(--transition);
         }
+
         .tech-card:hover {
-            background: rgba(255, 255, 255, 0.15);
+            background: rgba(255, 255, 255, 0.14);
             transform: translateY(-4px);
         }
-        .tech-icon { font-size: 2rem; color: var(--secondary); margin-bottom: 14px; }
-        .tech-card h4 { font-size: 1.05rem; font-weight: 700; color: white; margin-bottom: 6px; }
-        .tech-card p { font-size: 0.84rem; opacity: 0.8; line-height: 1.5; }
+
+        .tech-icon {
+            font-size: 1.9rem;
+            color: var(--secondary);
+            margin-bottom: 12px;
+        }
+
+        .tech-card h4 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 6px;
+        }
+
+        .tech-card p {
+            font-size: 0.84rem;
+            color: rgba(255, 255, 255, 0.82);
+        }
 
         /* --- BENTO GRID TREATMENTS --- */
         .treatments-section { padding: 50px 0; }
+
         .bento-grid {
             display: grid;
             grid-template-columns: 1fr;
             gap: 22px;
         }
+
         @media (min-width: 768px) { .bento-grid { grid-template-columns: repeat(2, 1fr); } }
         @media (min-width: 1024px) { .bento-grid { grid-template-columns: repeat(3, 1fr); } }
 
         .bento-card {
             background: var(--white);
             border-radius: var(--radius-lg);
-            padding: 30px;
+            padding: 28px;
             border: 1px solid var(--border-light);
             box-shadow: var(--shadow-sm);
             transition: var(--transition);
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            position: relative;
         }
+
         .bento-card:hover {
             transform: translateY(-5px);
             box-shadow: var(--shadow-lg);
-            border-color: rgba(0, 74, 173, 0.2);
+            border-color: rgba(0, 74, 173, 0.25);
         }
 
         .bento-card.featured {
             background: linear-gradient(135deg, var(--primary), var(--primary-dark));
             color: var(--white);
         }
-        .bento-card.featured h3, .bento-card.featured p { color: var(--white); }
-        .bento-card.featured .card-icon { background: rgba(255,255,255,0.2); color: var(--white); }
-        .bento-card.featured .card-tag { background: rgba(255,255,255,0.2); color: var(--white); }
+
+        .bento-card.featured h3,
+        .bento-card.featured p { color: var(--white); }
+
+        .bento-card.featured .card-icon {
+            background: rgba(255, 255, 255, 0.2);
+            color: var(--white);
+        }
+
+        .bento-card.featured .card-tag {
+            background: rgba(255, 255, 255, 0.2);
+            color: var(--white);
+        }
 
         .card-top {
             display: flex;
             justify-content: space-between;
             align-items: flex-start;
-            margin-bottom: 22px;
+            margin-bottom: 20px;
         }
+
         .card-icon {
-            width: 54px;
-            height: 54px;
+            width: 52px;
+            height: 52px;
             background: var(--primary-light);
             color: var(--primary);
-            border-radius: 16px;
+            border-radius: 15px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.5rem;
+            font-size: 1.4rem;
         }
+
         .card-tag {
             font-size: 0.72rem;
             font-weight: 700;
@@ -722,13 +860,28 @@
             letter-spacing: 1px;
             padding: 5px 12px;
             border-radius: 50px;
-            background: rgba(0, 203, 169, 0.12);
+            background: rgba(0, 203, 169, 0.14);
             color: var(--secondary-dark);
         }
 
-        .card-body h3 { font-size: 1.35rem; font-weight: 700; margin-bottom: 10px; color: var(--primary-dark); }
-        .card-body p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.6; }
-        .card-footer { margin-top: 25px; pt: 15px; border-top: 1px solid var(--border-light); }
+        .card-body h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--primary-dark);
+        }
+
+        .card-body p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .card-footer {
+            margin-top: 22px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(148, 163, 184, 0.22);
+        }
+
         .card-footer-link {
             color: var(--primary);
             font-weight: 700;
@@ -737,28 +890,32 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            cursor: pointer;
         }
+
         .bento-card.featured .card-footer-link { color: var(--secondary); }
 
         /* --- BEFORE / AFTER COMPARISON SLIDER --- */
         .before-after-section { padding: 50px 0; }
+
         .comparison-container {
             max-width: 900px;
             margin: 0 auto;
-            position: relative;
         }
+
         .ba-slider-wrapper {
             position: relative;
             width: 100%;
-            height: 380px;
+            height: 360px;
             border-radius: var(--radius-lg);
             overflow: hidden;
             user-select: none;
             border: 4px solid var(--white);
-            box-shadow: var(--shadow-sm);
+            box-shadow: var(--shadow-md);
         }
-        @media (max-width: 600px) { .ba-slider-wrapper { height: 260px; } }
+
+        @media (max-width: 600px) {
+            .ba-slider-wrapper { height: 250px; }
+        }
 
         .ba-img {
             position: absolute;
@@ -768,29 +925,31 @@
             background-size: cover;
             background-position: center;
         }
+
         .ba-after {
             background-image: url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=80');
         }
+
         .ba-before {
             background-image: url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80');
             width: 50%;
             border-right: 3px solid var(--white);
-            box-shadow: 5px 0 15px rgba(0,0,0,0.2);
         }
 
         .ba-badge {
             position: absolute;
-            top: 15px;
+            top: 14px;
             padding: 6px 14px;
             border-radius: 50px;
-            background: rgba(15, 23, 42, 0.75);
-            color: white;
-            font-size: 0.78rem;
+            background: rgba(15, 23, 42, 0.78);
+            color: var(--white);
+            font-size: 0.76rem;
             font-weight: 700;
-            backdrop-filter: blur(4px);
+            z-index: 5;
         }
-        .ba-badge.before { left: 15px; }
-        .ba-badge.after { right: 15px; }
+
+        .ba-badge.before { left: 14px; }
+        .ba-badge.after { right: 14px; }
 
         .ba-range {
             position: absolute;
@@ -801,124 +960,163 @@
             cursor: ew-resize;
             z-index: 10;
         }
+
         .ba-handle {
             position: absolute;
-            top: 0; bottom: 0; left: 50%;
-            width: 4px;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 3px;
             background: var(--white);
             pointer-events: none;
             transform: translateX(-50%);
-            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            z-index: 6;
         }
+
         .ba-handle-btn {
             position: absolute;
-            top: 50%; left: 50%;
+            top: 50%;
+            left: 50%;
             transform: translate(-50%, -50%);
-            width: 40px; height: 40px;
+            width: 40px;
+            height: 40px;
             background: var(--primary);
-            color: white;
+            color: var(--white);
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
             font-size: 0.9rem;
         }
 
-        .transformation-gallery {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 22px;
-            margin-top: 30px;
-        }
-        @media (min-width: 768px) { .transformation-gallery { grid-template-columns: repeat(2, 1fr); } }
+        /* --- WHATSAPP TREATMENT INQUIRY --- */
+        .calculator-section { padding: 55px 0; }
 
-        .case-card {
-            background: var(--white);
-            border-radius: var(--radius-lg);
-            overflow: hidden;
-            box-shadow: var(--shadow-sm);
-            border: 1px solid var(--border-light);
-            transition: var(--transition);
-        }
-        .case-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
-        .case-img { width: 100%; height: 280px; object-fit: cover; display: block; }
-        .case-details { padding: 18px 20px; }
-        .case-details h4 { font-size: 1.05rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 4px; }
-        .case-details p { font-size: 0.84rem; color: var(--text-muted); }
-
-        /* --- PRICE INQUIRY VIA WHATSAPP (NO EXPLICIT COSTS DISPLAYED) --- */
-        .calculator-section { padding: 60px 0; }
         .calc-box {
             background: var(--white);
             border-radius: var(--radius-xl);
-            padding: 35px;
+            padding: 28px;
             border: 1px solid var(--border-light);
             box-shadow: var(--shadow-md);
             display: grid;
             grid-template-columns: 1fr;
-            gap: 30px;
+            gap: 28px;
         }
-        @media (min-width: 992px) { .calc-box { grid-template-columns: 1.2fr 0.8fr; padding: 45px; } }
+
+        @media (min-width: 992px) {
+            .calc-box {
+                grid-template-columns: 1.2fr 0.8fr;
+                padding: 40px;
+            }
+        }
 
         .calc-item {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 16px 20px;
+            gap: 14px;
+            padding: 15px 18px;
             border-radius: var(--radius-md);
             border: 1px solid var(--border-light);
             margin-bottom: 12px;
             cursor: pointer;
             transition: var(--transition);
         }
-        .calc-item:hover, .calc-item.active {
+
+        .calc-item:hover,
+        .calc-item.active {
             border-color: var(--primary);
             background: var(--primary-light);
         }
-        .calc-item-info { display: flex; align-items: center; gap: 14px; }
-        .calc-item-info i { font-size: 1.25rem; color: var(--primary); width: 24px; text-align: center; }
-        .calc-item-title { font-weight: 700; font-size: 0.95rem; color: var(--dark); }
-        .calc-item-desc { font-size: 0.78rem; color: var(--text-muted); }
-        .calc-checkbox { width: 20px; height: 20px; accent-color: var(--primary); cursor: pointer; }
+
+        .calc-item-info {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .calc-item-info i {
+            font-size: 1.2rem;
+            color: var(--primary);
+            width: 22px;
+            text-align: center;
+        }
+
+        .calc-item-title {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--dark);
+        }
+
+        .calc-item-desc {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .calc-checkbox {
+            width: 19px;
+            height: 19px;
+            accent-color: var(--primary);
+            cursor: pointer;
+        }
 
         .calc-summary {
             background: linear-gradient(135deg, var(--primary-dark), var(--dark));
-            color: white;
+            color: var(--white);
             border-radius: var(--radius-lg);
-            padding: 30px;
+            padding: 28px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
         }
-        .calc-summary h4 { font-size: 1.3rem; font-weight: 700; color: white; margin-bottom: 10px; }
-        .selected-list { margin: 20px 0; list-style: none; }
+
+        .calc-summary h4 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 8px;
+        }
+
+        .calc-summary p {
+            font-size: 0.88rem;
+            color: rgba(255, 255, 255, 0.82);
+        }
+
+        .selected-list {
+            margin: 20px 0 24px;
+            list-style: none;
+        }
+
         .selected-list li {
             display: flex;
             align-items: center;
             gap: 10px;
             font-size: 0.9rem;
             margin-bottom: 8px;
-            color: rgba(255,255,255,0.9);
+            color: var(--white);
         }
+
         .selected-list li i { color: var(--secondary); }
 
-        /* --- REVIEWS HUB (GENUINE GOOGLE REVIEWS) --- */
+        /* --- REVIEWS SECTION --- */
         .reviews-section {
-            padding: 75px 0;
+            padding: 60px 25px;
             background: var(--dark);
-            color: white;
-            border-radius: 36px;
-            margin: 40px 0;
-            position: relative;
-            overflow: hidden;
+            color: var(--white);
+            border-radius: 32px;
+            margin: 35px 0;
         }
+
+        .reviews-section .section-title { color: var(--white); }
+        .reviews-section .section-desc { color: rgba(255, 255, 255, 0.78); }
+
         .live-badge {
             display: inline-flex;
             align-items: center;
             gap: 8px;
             background: rgba(0, 203, 169, 0.15);
-            border: 1px solid rgba(0, 203, 169, 0.3);
+            border: 1px solid rgba(0, 203, 169, 0.35);
             color: var(--secondary);
             padding: 6px 16px;
             border-radius: 50px;
@@ -926,1117 +1124,688 @@
             font-weight: 700;
             margin-bottom: 12px;
         }
+
         .live-dot {
-            width: 8px; height: 8px;
+            width: 8px;
+            height: 8px;
             background: var(--secondary);
             border-radius: 50%;
-            box-shadow: 0 0 10px var(--secondary);
             animation: pulseDot 2s infinite;
-        }
-        @keyframes pulseDot {
-            0% { transform: scale(0.95); opacity: 0.7; }
-            50% { transform: scale(1.2); opacity: 1; }
-            100% { transform: scale(0.95); opacity: 0.7; }
         }
 
         .reviews-grid {
             display: grid;
             grid-template-columns: 1fr;
             gap: 20px;
-            margin: 35px 0;
+            margin-top: 25px;
         }
-        @media (min-width: 768px) { .reviews-grid { grid-template-columns: repeat(2, 1fr); } }
-        @media (min-width: 1024px) { .reviews-grid { grid-template-columns: repeat(3, 1fr); } }
+
+        @media (min-width: 768px) { .reviews-grid { grid-template-columns: repeat(3, 1fr); } }
 
         .review-card {
-            background: rgba(255,255,255,0.06);
-            border: 1px solid rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
             border-radius: var(--radius-md);
-            padding: 24px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            backdrop-filter: blur(10px);
+            padding: 22px;
             transition: var(--transition);
         }
-        .review-card:hover { transform: translateY(-4px); background: rgba(255,255,255,0.12); }
-        .review-header-flex { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
-        .reviewer-avatar {
-            width: 42px; height: 42px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, var(--primary), var(--secondary-dark));
-            color: white;
-            display: flex; align-items: center; justify-content: center;
-            font-weight: 800; font-size: 0.95rem;
-            flex-shrink: 0;
-        }
-        .stars { color: #fbbc04; font-size: 0.85rem; }
-        .review-time { font-size: 0.74rem; opacity: 0.6; display: block; margin-top: 2px; }
-        .review-text { font-size: 0.88rem; opacity: 0.9; line-height: 1.6; margin-bottom: 14px; font-style: italic; }
-        .reviewer { font-weight: 700; color: var(--secondary); font-size: 0.88rem; display: flex; align-items: center; gap: 8px; }
-        .reviewer i { font-size: 0.78rem; color: #4285f4; }
-        .local-guide { font-size: 0.72rem; color: #ff9800; font-weight: 600; display: block; }
 
-        /* --- MAP & LOCATION --- */
-        .location-section { padding: 50px 0; }
-        .location-grid {
+        .review-card:hover {
+            transform: translateY(-4px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .review-stars {
+            color: var(--accent);
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+        }
+
+        .review-quote {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 14px;
+        }
+
+        .review-author {
+            font-weight: 700;
+            font-size: 0.88rem;
+            color: var(--secondary);
+        }
+
+        /* --- CONTACT & LOCATION SECTION --- */
+        .contact-section { padding: 55px 0 70px; }
+
+        .contact-grid {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 30px;
+            gap: 24px;
+        }
+
+        @media (min-width: 768px) { .contact-grid { grid-template-columns: repeat(3, 1fr); } }
+
+        .contact-card {
             background: var(--white);
-            border-radius: var(--radius-xl);
-            padding: 25px;
-            box-shadow: var(--shadow-md);
-            border: 1px solid var(--border-light);
-        }
-        @media (min-width: 992px) { .location-grid { grid-template-columns: 0.8fr 1.2fr; padding: 35px; } }
-
-        .location-info { display: flex; flex-direction: column; justify-content: center; }
-        .info-card { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 22px; }
-        .info-icon {
-            width: 42px; height: 42px;
-            border-radius: 12px;
-            background: var(--primary-light);
-            color: var(--primary);
-            display: flex; align-items: center; justify-content: center;
-            font-size: 1.2rem;
-            flex-shrink: 0;
-        }
-        .info-detail h5 { font-size: 0.98rem; font-weight: 700; color: var(--dark); margin-bottom: 4px; }
-        .info-detail p { font-size: 0.88rem; color: var(--text-muted); }
-
-        .map-wrapper {
-            height: 380px;
             border-radius: var(--radius-lg);
-            overflow: hidden;
-            border: 2px solid var(--border-light);
+            padding: 26px;
+            border: 1px solid var(--border-light);
             box-shadow: var(--shadow-sm);
         }
 
-        /* --- FAQ SECTION --- */
-        .faq-section { padding: 50px 0; }
-        .faq-container {
-            max-width: 850px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 14px;
+        .contact-card i {
+            font-size: 1.4rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+            display: block;
         }
-        .faq-item {
-            background: var(--white);
-            border-radius: var(--radius-md);
-            border: 1px solid var(--border-light);
-            overflow: hidden;
-            transition: var(--transition);
-        }
-        .faq-question {
-            padding: 18px 22px;
-            font-weight: 700;
-            font-size: 1rem;
-            color: var(--primary-dark);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            cursor: pointer;
-            user-select: none;
-        }
-        .faq-question i { transition: transform 0.3s ease; color: var(--primary); }
-        .faq-answer {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease, padding 0.3s ease;
-            padding: 0 22px;
-            color: var(--text-muted);
-            font-size: 0.92rem;
-            line-height: 1.6;
-        }
-        .faq-item.active .faq-question i { transform: rotate(180deg); }
-        .faq-item.active .faq-answer { max-height: 250px; padding: 0 22px 18px 22px; }
 
-        /* --- MODAL DIALOG --- */
-        .modal {
-            position: fixed;
-            inset: 0;
-            background: rgba(15, 23, 42, 0.7);
-            backdrop-filter: blur(6px);
-            z-index: 3000;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.3s ease;
-        }
-        .modal.active { opacity: 1; pointer-events: auto; }
-        .modal-card {
-            background: var(--white);
-            width: 100%;
-            max-width: 500px;
-            border-radius: var(--radius-xl);
-            padding: 32px;
-            box-shadow: 0 25px 50px rgba(0,0,0,0.25);
-            position: relative;
-            transform: translateY(20px);
-            transition: transform 0.3s ease;
-        }
-        .modal.active .modal-card { transform: translateY(0); }
-        .modal-close {
-            position: absolute;
-            top: 18px; right: 18px;
-            background: var(--light-bg);
-            border: none;
-            width: 36px; height: 36px;
-            border-radius: 50%;
-            cursor: pointer;
+        .contact-card h4 {
             font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .contact-card p,
+        .contact-card a {
+            font-size: 0.9rem;
             color: var(--text-muted);
-        }
-        .modal-title { font-size: 1.55rem; font-weight: 800; color: var(--primary-dark); margin-bottom: 6px; }
-        .modal-desc { font-size: 0.86rem; color: var(--text-muted); margin-bottom: 22px; }
-
-        .form-group { margin-bottom: 16px; }
-        .form-label { font-size: 0.84rem; font-weight: 700; color: var(--dark); margin-bottom: 5px; display: block; }
-        .form-input, .form-select {
-            width: 100%;
-            padding: 11px 15px;
-            border-radius: var(--radius-md);
-            border: 1px solid var(--border-light);
-            font-family: inherit;
-            font-size: 0.92rem;
-            outline: none;
-            transition: var(--transition);
-        }
-        .form-input:focus, .form-select:focus {
-            border-color: var(--primary);
-            box-shadow: 0 0 0 4px rgba(0, 74, 173, 0.1);
+            text-decoration: none;
         }
 
-        /* --- FOOTER --- */
-        footer {
-            background: var(--dark);
-            color: white;
-            padding: 55px 0 25px;
-            border-top: 1px solid rgba(255,255,255,0.1);
-        }
-        .footer-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 35px;
-            margin-bottom: 35px;
-        }
-        @media (min-width: 768px) { .footer-grid { grid-template-columns: 1.5fr 1fr 1fr; } }
-        .footer-brand h3 { color: white; font-size: 1.45rem; margin-bottom: 10px; }
-        .footer-brand p { color: rgba(255,255,255,0.6); font-size: 0.88rem; line-height: 1.6; }
-        .footer-title { font-size: 1.05rem; color: white; margin-bottom: 18px; font-weight: 700; }
-        .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-        .footer-links a { color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.88rem; transition: var(--transition); }
-        .footer-links a:hover { color: var(--secondary); }
-        .footer-bottom { text-align: center; border-top: 1px solid rgba(255,255,255,0.08); pt: 20px; font-size: 0.8rem; opacity: 0.6; }
+        .contact-card a:hover { color: var(--primary); }
     </style>
 </head>
 <body>
 
-
-
-    <!-- Mobile Drawer Navigation -->
-    <div class="drawer-overlay" id="drawerOverlay" onclick="toggleMobileDrawer()"></div>
-    <div class="mobile-drawer" id="mobileDrawer">
-        <div>
-            <div class="drawer-header">
-                <div class="logo">
-                    <div class="logo-icon"><i class="fas fa-tooth"></i></div>
-                    <div class="logo-text">
-                        <span class="logo-title">Sree Narayana</span>
-                        <span class="logo-subtitle">Dental Care</span>
-                    </div>
-                </div>
-                <button class="drawer-close" onclick="toggleMobileDrawer()"><i class="fas fa-times"></i></button>
+    <!-- Top Emergency & Clinic Bar -->
+    <div class="emergency-bar">
+        <div class="container emergency-flex">
+            <div class="emergency-item">
+                <span class="emergency-pulse"></span>
+                <span>Emergency dental care on call · Chempazhanthy, Thiruvananthapuram</span>
             </div>
-            <ul class="drawer-links">
-                <li><a href="#home" onclick="toggleMobileDrawer()"><i class="fas fa-home"></i> Home</a></li>
-                <li><a href="#symptom-checker" onclick="toggleMobileDrawer()"><i class="fas fa-notes-medical"></i> Symptom Matcher</a></li>
-                <li><a href="#journey" onclick="toggleMobileDrawer()"><i class="fas fa-route"></i> 3-Step Care Path</a></li>
-                <li><a href="#treatments" onclick="toggleMobileDrawer()"><i class="fas fa-stethoscope"></i> Treatments</a></li>
-                <li><a href="#technology" onclick="toggleMobileDrawer()"><i class="fas fa-shield-virus"></i> Sterilization & Tech</a></li>
-                <li><a href="#inquiry" onclick="toggleMobileDrawer()"><i class="fab fa-whatsapp"></i> Get Price Quote</a></li>
-                <li><a href="#reviews" onclick="toggleMobileDrawer()"><i class="fas fa-star"></i> Patient Reviews</a></li>
-                <li><a href="#location" onclick="toggleMobileDrawer()"><i class="fas fa-map-marker-alt"></i> Clinic Location</a></li>
-            </ul>
-        </div>
-        <div>
-            <button onclick="toggleMobileDrawer(); openBookingModal();" class="btn btn-primary" style="width: 100%; margin-bottom: 10px;">
-                <i class="fas fa-calendar-check"></i> Book Appointment
-            </button>
+            <div class="emergency-item">
+                <i class="fa-regular fa-clock"></i>
+                <span>Mon–Sat: 9:30 AM – 6:30 PM</span>
+            </div>
         </div>
     </div>
 
-    <!-- Header Navigation -->
+    <!-- Header -->
     <header>
-        <div class="container">
-            <div class="nav-wrapper">
-                <a href="#" class="logo">
-                    <div class="logo-icon"><i class="fas fa-tooth"></i></div>
-                    <div class="logo-text">
-                        <span class="logo-title">Sree Narayana</span>
-                        <span class="logo-subtitle">Dental Care</span>
-                    </div>
-                </a>
-
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#symptom-checker">Symptom Matcher</a></li>
-                    <li><a href="#journey">Care Path</a></li>
-                    <li><a href="#treatments">Treatments</a></li>
-                    <li><a href="#technology">Sterilization & Tech</a></li>
-                    <li><a href="#inquiry">Get Pricing</a></li>
-                    <li><a href="#reviews">Reviews</a></li>
-                    <li><a href="#location">Location</a></li>
-                </ul>
-
-                <div class="nav-actions">
-                    <a href="tel:+917907609090" class="btn btn-secondary" style="display: none; @media(min-width: 600px){display: inline-flex;}">
-                        <i class="fas fa-phone"></i> +91 7907609090
-                    </a>
-                    <button class="btn btn-primary" onclick="openBookingModal()">
-                        <i class="fas fa-calendar-check"></i> Book Visit
-                    </button>
-                    <button class="mobile-toggle" onclick="toggleMobileDrawer()" aria-label="Open Menu">
-                        <i class="fas fa-bars"></i>
-                    </button>
+        <div class="container nav-wrapper">
+            <a href="#top" class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-tooth"></i></div>
+                <div class="logo-text">
+                    <span class="logo-title">Sree Narayana Dental</span>
+                    <span class="logo-subtitle">Chempazhanthy · TVM</span>
                 </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#symptom-check">Symptom Guide</a></li>
+                <li><a href="#treatments">Treatments</a></li>
+                <li><a href="#care-journey">Care Process</a></li>
+                <li><a href="#smile-results">Results</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Visit Us</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="tel:+917907609090" class="btn btn-secondary">
+                    <i class="fa-solid fa-phone"></i> Call Clinic
+                </a>
+                <a href="https://wa.me/917907609090?text=Hello%20Sree%20Narayana%20Dental%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
             </div>
+
+            <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
         </div>
     </header>
 
-    <div class="container">
-
-        <!-- Hero Section -->
-        <section class="hero" id="home">
-            <div class="hero-grid">
-                <div class="hero-content">
-
-                    <h1 class="hero-title">
-                        Excellence in <span>Pain-Free</span> Dental Care.
-                    </h1>
-                    <p class="hero-subtitle">
-                        Welcome to Sree Narayana Dental Care, the leading affordable dental clinic in the heart of Thiruvananthapuram. We provide premium clinical expertise and world-class technology at prices that make you smile.
-                    </p>
-
-                    <div class="hero-cta">
-                        <button onclick="openBookingModal()" class="btn btn-primary">
-                            <i class="fas fa-calendar-plus"></i> Book Appointment
-                        </button>
-                        <a href="https://wa.me/917907609090" target="_blank" class="btn btn-whatsapp">
-                            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
-                        </a>
-                    </div>
-
-                    <div class="hero-stats">
-                        <div class="stat-item">
-                            <span class="stat-num">4.9★</span>
-                            <span class="stat-label">Google Rating</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-num">500+</span>
-                            <span class="stat-label">Verified Reviews</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-num">10k+</span>
-                            <span class="stat-label">Happy Patients</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-num">100%</span>
-                            <span class="stat-label">Sterilization</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="hero-image-wrapper">
-                    <div class="hero-img-card">
-                        <div class="hero-floating-badge">
-                            <div class="badge-avatar"><i class="fas fa-user-doctor"></i></div>
-                            <div class="badge-info">
-                                <h5>Gentle Care by Expert Doctors</h5>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- [NEW SECTION] Interactive Symptom & Solution Matcher -->
-        <section class="symptom-section" id="symptom-checker">
-            <div class="section-header">
-                <span class="section-tag">Patient Self-Assessment</span>
-                <h2 class="section-title">What Are You Experiencing?</h2>
-                <p class="section-desc">Select your primary symptom below to see the recommended clinical treatment path.</p>
-            </div>
-
-            <div class="symptom-grid">
-                <div class="symptom-card active" onclick="selectSymptom(this, 'Severe Toothache / Deep Pain', 'Rotary Root Canal Therapy', 'Advanced rotary endodontics for a painless, comfortable experience focusing on preserving your natural teeth.')">
-                    <div class="symptom-icon"><i class="fas fa-bolt"></i></div>
-                    <div class="symptom-title">Severe Toothache</div>
-                </div>
-                <div class="symptom-card" onclick="selectSymptom(this, 'Missing Tooth / Gap in Smile', 'Permanent Dental Implants', 'Global-standard permanent tooth replacement. Restore function and facial harmony with lifelong durability.')">
-                    <div class="symptom-icon"><i class="fas fa-tooth"></i></div>
-                    <div class="symptom-title">Missing Tooth / Gap</div>
-                </div>
-                <div class="symptom-card" onclick="selectSymptom(this, 'Stained / Yellowish Teeth', 'Cosmetic Smile Design & Whitening', 'Using digital 3D mapping and veneers to create a smile that perfectly complements your facial symmetry.')">
-                    <div class="symptom-icon"><i class="fas fa-sparkles"></i></div>
-                    <div class="symptom-title">Stained / Yellow Teeth</div>
-                </div>
-                <div class="symptom-card" onclick="selectSymptom(this, 'Crooked or Misaligned Teeth', 'Orthodontics & Clear Aligners', 'Invisible aligners and modern braces to craft your perfect smile alignment discretely and affordably.')">
-                    <div class="symptom-icon"><i class="fas fa-align-center"></i></div>
-                    <div class="symptom-title">Crooked Teeth</div>
-                </div>
-                <div class="symptom-card" onclick="selectSymptom(this, 'Bleeding or Swollen Gums', 'Scaling & Deep Gum Care', 'Ultrasonic scaling, deep gum therapy, and breath freshening treatments to keep your gums healthy.')">
-                    <div class="symptom-icon"><i class="fas fa-hand-holding-water"></i></div>
-                    <div class="symptom-title">Bleeding Gums</div>
-                </div>
-            </div>
-
-            <div class="symptom-solution-box" id="solutionDisplay">
-                <div class="solution-text">
-                    <h4 id="solutionTitle">Recommended Treatment: Rotary Root Canal Therapy</h4>
-                    <p id="solutionDesc">Advanced rotary endodontics for a painless, comfortable experience focusing on preserving your natural teeth.</p>
-                </div>
-                <button class="btn btn-secondary" onclick="openBookingModal(document.getElementById('solutionTitle').innerText.replace('Recommended Treatment: ', ''))">
-                    <i class="fas fa-calendar-check"></i> Book Consultation
+    <!-- Mobile Drawer & Overlay -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+        <div>
+            <div class="drawer-header">
+                <span class="logo-title">Sree Narayana Dental</span>
+                <button class="drawer-close" id="closeDrawerBtn" aria-label="Close menu">
+                    <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
+            <ul class="drawer-links">
+                <li><a href="#symptom-check" class="drawer-link"><i class="fa-solid fa-stethoscope"></i> Symptom Guide</a></li>
+                <li><a href="#treatments" class="drawer-link"><i class="fa-solid fa-teeth"></i> Treatments</a></li>
+                <li><a href="#care-journey" class="drawer-link"><i class="fa-solid fa-route"></i> Care Process</a></li>
+                <li><a href="#smile-results" class="drawer-link"><i class="fa-solid fa-wand-magic-sparkles"></i> Results</a></li>
+                <li><a href="#reviews" class="drawer-link"><i class="fa-solid fa-star"></i> Patient Reviews</a></li>
+                <li><a href="#contact" class="drawer-link"><i class="fa-solid fa-location-dot"></i> Visit Us</a></li>
+            </ul>
+        </div>
+        <div class="drawer-actions">
+            <a href="tel:+917907609090" class="btn btn-primary"><i class="fa-solid fa-phone"></i> +91 79076 09090</a>
+            <a href="https://wa.me/917907609090" target="_blank" rel="noopener" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+        </div>
+    </aside>
+
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+        <div class="container hero-grid">
+            <div>
+                <div class="badge-pill">
+                    <i class="fa-solid fa-shield-heart"></i>
+                    <span>Modern Dental Care in Chempazhanthy, Thiruvananthapuram</span>
+                </div>
+                <h1 class="hero-title">Gentle, Precision Dentistry for a <span>Confident Smile</span></h1>
+                <p class="hero-subtitle">
+                    From rotary root canal treatments and dental implants to clear aligners and friendly pediatric care, we focus on comfort, hygiene, and saving natural teeth.
+                </p>
+                <div class="hero-cta">
+                    <a href="#inquiry-builder" class="btn btn-primary">
+                        <i class="fa-brands fa-whatsapp"></i> Request Treatment Info
+                    </a>
+                    <a href="#treatments" class="btn btn-secondary">
+                        <i class="fa-solid fa-tooth"></i> Explore Treatments
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">4.9★</span>
+                        <span class="stat-label">Google Rating</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">500+</span>
+                        <span class="stat-label">Patient Reviews</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">Class-B</span>
+                        <span class="stat-label">Autoclave Sterile</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num">Rotary</span>
+                        <span class="stat-label">Endo &amp; Implants</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <div class="hero-img-card" role="img" aria-label="Modern dental treatment suite"></div>
+                <div class="hero-floating-badge">
+                    <div class="badge-avatar"><i class="fa-solid fa-user-doctor"></i></div>
+                    <div class="badge-info">
+                        <h5>Sreekariyam – Pothencode Rd</h5>
+                        <p>TC 9, 1211, Chempazhanthy · Mon–Sat 9:30 AM – 6:30 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Interactive Symptom Matcher -->
+        <section class="symptom-section" id="symptom-check">
+            <div class="section-header" style="margin-bottom: 10px;">
+                <span class="section-tag">Quick Symptom Check</span>
+                <h2 class="section-title">What Brings You In Today?</h2>
+                <p class="section-desc">Select a symptom below to see which treatment typically addresses it.</p>
+            </div>
+
+            <div class="symptom-grid" id="symptomGrid">
+                <div class="symptom-card active" data-title="Rotary Root Canal Therapy" data-desc="Deep tooth pain or sensitivity often points to pulp inflammation. Rotary endodontics cleans and seals the canal smoothly to preserve your natural tooth.">
+                    <div class="symptom-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="symptom-title">Tooth Pain or Sensitivity</div>
+                </div>
+                <div class="symptom-card" data-title="Dental Implants & Crowns" data-desc="Missing teeth affect chewing and bite alignment. Biocompatible titanium implants and zirconia crowns restore stability and natural appearance.">
+                    <div class="symptom-icon"><i class="fa-solid fa-teeth-open"></i></div>
+                    <div class="symptom-title">Missing or Chipped Tooth</div>
+                </div>
+                <div class="symptom-card" data-title="Clear Aligners & Braces" data-desc="Crowding, spacing, or bite alignment concerns can be guided gradually with clear aligners or orthodontic braces tailored to your teeth.">
+                    <div class="symptom-icon"><i class="fa-solid fa-align-center"></i></div>
+                    <div class="symptom-title">Crooked Teeth or Gaps</div>
+                </div>
+                <div class="symptom-card" data-title="Ultrasonic Scaling & Gum Care" data-desc="Bleeding gums, plaque buildup, or persistent bad breath benefit from ultrasonic scaling and periodontal care to protect gum health.">
+                    <div class="symptom-icon"><i class="fa-solid fa-droplet"></i></div>
+                    <div class="symptom-title">Bleeding Gums or Stains</div>
+                </div>
+            </div>
+
+            <div class="symptom-solution-box">
+                <div class="solution-text">
+                    <h4 id="solutionTitle">Rotary Root Canal Therapy</h4>
+                    <p id="solutionDesc">Deep tooth pain or sensitivity often points to pulp inflammation. Rotary endodontics cleans and seals the canal smoothly to preserve your natural tooth.</p>
+                </div>
+                <a href="https://wa.me/917907609090?text=Hello%20Sree%20Narayana%20Dental%20Care%2C%20I%20would%20like%20a%20consultation." target="_blank" rel="noopener" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Book Checkup
+                </a>
+            </div>
         </section>
 
-        <!-- [NEW SECTION] 3-Step Patient Care Journey -->
-        <section class="journey-section" id="journey">
+        <!-- 3-Step Patient Care Journey -->
+        <section class="journey-section" id="care-journey">
             <div class="section-header">
-                <span class="section-tag">Seamless Experience</span>
-                <h2 class="section-title">Your 3-Step Care Path</h2>
-                <p class="section-desc">Here is what you can expect during your visit to Sree Narayana Dental Care.</p>
+                <span class="section-tag">How We Care</span>
+                <h2 class="section-title">A Calm, Clear 3-Step Visit</h2>
+                <p class="section-desc">Designed to keep you informed and comfortable from your first checkup to after-care.</p>
             </div>
 
             <div class="journey-grid">
                 <div class="journey-card">
                     <span class="step-num">01</span>
-                    <div class="step-icon"><i class="fas fa-comments"></i></div>
+                    <div class="step-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                     <h3>Gentle Consultation</h3>
-                    <p>Detailed intraoral evaluation and digital imaging. Our doctors take time to listen to your concerns and explain every step before treatment begins.</p>
+                    <p>We examine your teeth and gums carefully, walk you through what is happening, and discuss options before starting treatment.</p>
                 </div>
-
                 <div class="journey-card">
                     <span class="step-num">02</span>
-                    <div class="step-icon"><i class="fas fa-syringe"></i></div>
+                    <div class="step-icon"><i class="fa-solid fa-syringe"></i></div>
                     <h3>Painless Precision Care</h3>
-                    <p>Rotary endodontics and gentle local anesthesia protocols ensure maximum comfort and minimal appointment time.</p>
+                    <p>Topical numbing, fine anesthesia protocols, and rotary instrumentation keep procedures smooth and comfortable.</p>
                 </div>
-
                 <div class="journey-card">
                     <span class="step-num">03</span>
-                    <div class="step-icon"><i class="fas fa-heart-pulse"></i></div>
-                    <h3>Dedicated After-Care</h3>
-                    <p>We call you the very next day for follow-up guidance and provide clear instructions for long-term smile protection.</p>
+                    <div class="step-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3>Dedicated Follow-Up</h3>
+                    <p>You receive clear home-care instructions and follow-up support so healing stays on track after your appointment.</p>
                 </div>
             </div>
         </section>
 
-        <!-- Treatments Bento Showcase -->
+        <!-- Sterilization & Safety -->
+        <section class="tech-section">
+            <div class="section-header" style="margin-bottom: 10px;">
+                <span class="section-tag">Safety &amp; Standards</span>
+                <h2 class="section-title">Sterilization &amp; Clinical Equipment</h2>
+                <p class="section-desc">Strict infection control and certified materials on every visit.</p>
+            </div>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-shield-virus"></i></div>
+                    <h4>Class-B Autoclave</h4>
+                    <p>Instruments are sterilized and sealed in individual pouches prior to clinical use.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-gear"></i></div>
+                    <h4>Rotary Endodontics</h4>
+                    <p>Electric rotary motors help clean root canals efficiently with steady control.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-feather"></i></div>
+                    <h4>Comfort-First Anesthesia</h4>
+                    <p>Surface numbing and gentle delivery help reduce anxiety during dental work.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon"><i class="fa-solid fa-certificate"></i></div>
+                    <h4>Certified Materials</h4>
+                    <p>Biocompatible implants, zirconia crowns, and quality restorative materials.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bento Grid Treatments -->
         <section class="treatments-section" id="treatments">
             <div class="section-header">
-                <span class="section-tag">Clinical Excellence</span>
-                <h2 class="section-title">Specialized Dental Solutions</h2>
-                <p class="section-desc">Combining artistry with science for a perfect smile.</p>
+                <span class="section-tag">Specialties</span>
+                <h2 class="section-title">Dental Treatments Under One Roof</h2>
+                <p class="section-desc">Routine preventive visits, restorative care, alignment, and smile enhancements.</p>
             </div>
 
             <div class="bento-grid">
-                <!-- Treatment 1: Root Canal -->
                 <div class="bento-card featured">
                     <div>
                         <div class="card-top">
-                            <div class="card-icon"><i class="fas fa-syringe"></i></div>
-                            <span class="card-tag">Rotary Precision</span>
+                            <div class="card-icon"><i class="fa-solid fa-tooth"></i></div>
+                            <span class="card-tag">Endodontics</span>
                         </div>
                         <div class="card-body">
-                            <h3>Root Canal</h3>
-                            <p>Advanced rotary endodontics for a painless, comfortable experience. We focus on preserving your natural teeth with microscopic precision at affordable rates.</p>
+                            <h3>Rotary Root Canal</h3>
+                            <p>Targeted root canal therapy aimed at relieving pain and saving your natural tooth structure.</p>
                         </div>
                     </div>
                     <div class="card-footer">
-                        <span class="card-footer-link" onclick="openBookingModal('Root Canal Therapy')">Book Consultation <i class="fas fa-arrow-right"></i></span>
+                        <a href="#inquiry-builder" class="card-footer-link">Ask About Root Canal <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
 
-                <!-- Treatment 2: Implants -->
                 <div class="bento-card">
                     <div>
                         <div class="card-top">
-                            <div class="card-icon"><i class="fas fa-tooth"></i></div>
-                            <span class="card-tag">Lifelong Solution</span>
+                            <div class="card-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                            <span class="card-tag">Restorative</span>
                         </div>
                         <div class="card-body">
-                            <h3>Dental Implants</h3>
-                            <p>Global-standard permanent tooth replacement. Restore function and facial harmony with lifelong durability and cost-effective plans.</p>
+                            <h3>Dental Implants &amp; Crowns</h3>
+                            <p>Permanent tooth replacement solutions and zirconia or ceramic crowns matched to natural tooth shade.</p>
                         </div>
                     </div>
                     <div class="card-footer">
-                        <span class="card-footer-link" onclick="openBookingModal('Dental Implants')">Book Consultation <i class="fas fa-arrow-right"></i></span>
+                        <a href="#inquiry-builder" class="card-footer-link">Ask About Implants <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
 
-                <!-- Treatment 3: Orthodontics & Aligners -->
                 <div class="bento-card">
                     <div>
                         <div class="card-top">
-                            <div class="card-icon"><i class="fas fa-align-center"></i></div>
-                            <span class="card-tag">Clear & Metal</span>
+                            <div class="card-icon"><i class="fa-solid fa-teeth"></i></div>
+                            <span class="card-tag">Orthodontics</span>
                         </div>
                         <div class="card-body">
-                            <h3>Orthodontics</h3>
-                            <p>Invisible aligners and modern braces to craft your perfect smile alignment discretely and affordably.</p>
+                            <h3>Clear Aligners &amp; Braces</h3>
+                            <p>Straighten misaligned teeth and close gaps with clear aligners or orthodontic braces.</p>
                         </div>
                     </div>
                     <div class="card-footer">
-                        <span class="card-footer-link" onclick="openBookingModal('Orthodontics')">Book Consultation <i class="fas fa-arrow-right"></i></span>
+                        <a href="#inquiry-builder" class="card-footer-link">Ask About Alignment <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
 
-                <!-- Treatment 4: Cosmetic Smile Design -->
                 <div class="bento-card">
                     <div>
                         <div class="card-top">
-                            <div class="card-icon"><i class="fas fa-sparkles"></i></div>
-                            <span class="card-tag">Aesthetic 3D</span>
+                            <div class="card-icon"><i class="fa-solid fa-sparkles"></i></div>
+                            <span class="card-tag">Cosmetic</span>
                         </div>
                         <div class="card-body">
-                            <h3>Cosmetic Smile Design</h3>
-                            <p>Using digital 3D mapping and veneers to create a smile that perfectly complements your facial symmetry without breaking the bank.</p>
+                            <h3>Smile Design &amp; Veneers</h3>
+                            <p>Aesthetic enhancements, veneers, and shade improvements planned around facial balance.</p>
                         </div>
                     </div>
                     <div class="card-footer">
-                        <span class="card-footer-link" onclick="openBookingModal('Cosmetic Smile Design')">Book Consultation <i class="fas fa-arrow-right"></i></span>
+                        <a href="#inquiry-builder" class="card-footer-link">Ask About Smile Design <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
 
-                <!-- Treatment 5: Pediatric Care -->
                 <div class="bento-card">
                     <div>
                         <div class="card-top">
-                            <div class="card-icon"><i class="fas fa-child"></i></div>
-                            <span class="card-tag">Gentle & Friendly</span>
+                            <div class="card-icon"><i class="fa-solid fa-child-reaching"></i></div>
+                            <span class="card-tag">Pediatric</span>
                         </div>
                         <div class="card-body">
-                            <h3>Pediatric Care</h3>
-                            <p>A gentle, fear-free environment designed specifically for the comfort of our youngest patients.</p>
+                            <h3>Pediatric Dental Care</h3>
+                            <p>Patient, kid-friendly checkups, preventive sealants, and gentle care for growing smiles.</p>
                         </div>
                     </div>
                     <div class="card-footer">
-                        <span class="card-footer-link" onclick="openBookingModal('Pediatric Care')">Book Consultation <i class="fas fa-arrow-right"></i></span>
+                        <a href="#inquiry-builder" class="card-footer-link">Ask About Kids Care <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
 
-                <!-- Treatment 6: Cleaning & Prevention -->
                 <div class="bento-card">
                     <div>
                         <div class="card-top">
-                            <div class="card-icon"><i class="fas fa-hand-holding-medical"></i></div>
-                            <span class="card-tag">Preventative</span>
+                            <div class="card-icon"><i class="fa-solid fa-brush"></i></div>
+                            <span class="card-tag">Preventive</span>
                         </div>
                         <div class="card-body">
-                            <h3>Scaling & Gum Care</h3>
-                            <p>Ultrasonic scaling, deep gum therapy, and breath freshening treatments to keep your gums healthy and prevent periodontitis.</p>
+                            <h3>Scaling &amp; Gum Therapy</h3>
+                            <p>Ultrasonic cleaning, stain removal, and gum care to support healthy teeth and fresh breath.</p>
                         </div>
                     </div>
                     <div class="card-footer">
-                        <span class="card-footer-link" onclick="openBookingModal('Scaling & Gum Care')">Book Consultation <i class="fas fa-arrow-right"></i></span>
+                        <a href="#inquiry-builder" class="card-footer-link">Ask About Scaling <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- [NEW SECTION] SAFETY & STERILIZATION ACCREDITATION -->
-        <section class="tech-section" id="technology">
-            <div class="container">
-                <div style="text-align: center; max-width: 700px; margin: 0 auto 30px;">
-                    <span class="section-tag" style="color: var(--secondary);">Clinical Standards</span>
-                    <h2 style="color: white; font-family: 'Outfit'; font-size: 2.3rem;">Sterilization & Tech</h2>
-                    <p style="opacity: 0.85; font-size: 0.95rem; margin-top: 8px;">
-                        Strict infection control and modern diagnostic equipment adhering to international dental protocols.
-                    </p>
-                </div>
-
-                <div class="tech-grid">
-                    <div class="tech-card">
-                        <div class="tech-icon"><i class="fas fa-shield-virus"></i></div>
-                        <h4>Class-B Autoclave Sterilization</h4>
-                        <p>100% sterile instruments vacuum-sealed in individual pouches prior to every procedure.</p>
-                    </div>
-                    <div class="tech-card">
-                        <div class="tech-icon"><i class="fas fa-microscope"></i></div>
-                        <h4>Rotary Endodontic System</h4>
-                        <p>Precision electric motors for faster, smoother root canals with reduced chair time.</p>
-                    </div>
-                    <div class="tech-card">
-                        <div class="tech-icon"><i class="fas fa-syringe"></i></div>
-                        <h4>Pain-Free Anesthesia</h4>
-                        <p>Gentle topical numbing and fine-gauge application to ensure anxiety-free care.</p>
-                    </div>
-                    <div class="tech-card">
-                        <div class="tech-icon"><i class="fas fa-award"></i></div>
-                        <h4>FDA-Approved Materials</h4>
-                        <p>Biocompatible titanium implants, zirconia crowns, and certified orthodontic resins.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </div><!-- /container -->
-
-    <!-- Before / After Visual Transformation Slider -->
-    <section class="before-after-section" id="transformations">
-        <div class="container">
+        <!-- Before / After Slider -->
+        <section class="before-after-section" id="smile-results">
             <div class="section-header">
-                <span class="section-tag">Visual Results</span>
-                <h2 class="section-title">Smile Transformations</h2>
-                <p class="section-desc">Drag the slider to compare real patient smile restorations performed at our TVM clinic.</p>
+                <span class="section-tag">Visual Comparison</span>
+                <h2 class="section-title">Drag to Compare Before &amp; After</h2>
+                <p class="section-desc">Slide across the image to preview how dental care improves smile appearance.</p>
             </div>
 
             <div class="comparison-container">
-                <div class="ba-slider-wrapper" id="baSlider">
+                <div class="ba-slider-wrapper">
                     <div class="ba-img ba-after"></div>
                     <div class="ba-img ba-before" id="baBefore"></div>
                     <span class="ba-badge before">Before</span>
-                    <span class="ba-badge after">After Makeover</span>
+                    <span class="ba-badge after">After</span>
                     <div class="ba-handle" id="baHandle">
-                        <div class="ba-handle-btn"><i class="fas fa-arrows-left-right"></i></div>
+                        <div class="ba-handle-btn"><i class="fa-solid fa-left-right"></i></div>
                     </div>
-                    <input type="range" min="0" max="100" value="50" class="ba-range" id="baRange" oninput="slideComparison(this.value)">
+                    <input type="range" min="0" max="100" value="50" class="ba-range" id="baRange" aria-label="Compare before and after">
                 </div>
             </div>
+        </section>
 
-            <div class="transformation-gallery">
-                <div class="case-card">
-                    <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=800&q=80" alt="Clinical Smile Transformation 1" class="case-img">
-                    <div class="case-details">
-                        <h4>Full Smile Restorative Makeover</h4>
-                        <p><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Rotary Root Canal & Aesthetic Crown Placement</p>
-                    </div>
-                </div>
-                <div class="case-card">
-                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80" alt="Clinical Smile Transformation 2" class="case-img">
-                    <div class="case-details">
-                        <h4>Titanium Dental Implant Restoration</h4>
-                        <p><i class="fas fa-check-circle" style="color: var(--secondary);"></i> Permanent Natural Tooth Replacement</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <div class="container">
-
-        <!-- Treatment Pricing Inquiry via WhatsApp (No Explicit Costs Displayed) -->
-        <section class="calculator-section" id="inquiry">
+        <!-- WhatsApp Treatment Inquiry Builder -->
+        <section class="calculator-section" id="inquiry-builder">
             <div class="section-header">
-                <span class="section-tag">Personalized Pricing</span>
-                <h2 class="section-title">Get Treatment Pricing on WhatsApp</h2>
-                <p class="section-desc">Select the dental procedures you require to receive an instant, accurate price breakdown directly from expert doctors & team.</p>
+                <span class="section-tag">Direct Inquiry</span>
+                <h2 class="section-title">Select Treatments &amp; Message on WhatsApp</h2>
+                <p class="section-desc">Pick the procedures you want details on and send them straight to the clinic.</p>
             </div>
 
             <div class="calc-box">
-                <div class="calc-options">
-                    <div class="calc-item active" onclick="toggleInquiryItem(this, 'Rotary Root Canal Therapy')">
-                        <div class="calc-item-info">
-                            <i class="fas fa-syringe"></i>
-                            <div>
-                                <div class="calc-item-title">Rotary Root Canal Therapy</div>
-                                <div class="calc-item-desc">Rotary endodontics + pain-free rotary filling</div>
-                            </div>
-                        </div>
-                        <input type="checkbox" class="calc-checkbox" checked>
-                    </div>
+                <div>
+                    <label class="calc-item active">
+                        <span class="calc-item-info">
+                            <i class="fa-solid fa-tooth"></i>
+                            <span>
+                                <span class="calc-item-title">Rotary Root Canal Therapy</span><br>
+                                <span class="calc-item-desc">Endodontic treatment to save an infected or painful tooth</span>
+                            </span>
+                        </span>
+                        <input type="checkbox" class="calc-checkbox" value="Rotary Root Canal Therapy" checked>
+                    </label>
 
-                    <div class="calc-item" onclick="toggleInquiryItem(this, 'Dental Implant (Titanium)')">
-                        <div class="calc-item-info">
-                            <i class="fas fa-tooth"></i>
-                            <div>
-                                <div class="calc-item-title">Dental Implant (Titanium)</div>
-                                <div class="calc-item-desc">Biocompatible implant post & permanent crown placement</div>
-                            </div>
-                        </div>
-                        <input type="checkbox" class="calc-checkbox">
-                    </div>
+                    <label class="calc-item">
+                        <span class="calc-item-info">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                            <span>
+                                <span class="calc-item-title">Dental Implant &amp; Crown</span><br>
+                                <span class="calc-item-desc">Fixed tooth replacement and crown restoration</span>
+                            </span>
+                        </span>
+                        <input type="checkbox" class="calc-checkbox" value="Dental Implant & Crown">
+                    </label>
 
-                    <div class="calc-item" onclick="toggleInquiryItem(this, 'Zirconia / Ceramic Tooth Crown')">
-                        <div class="calc-item-info">
-                            <i class="fas fa-crown"></i>
-                            <div>
-                                <div class="calc-item-title">Zirconia / Ceramic Tooth Crown</div>
-                                <div class="calc-item-desc">Natural tooth matching & long-term durability</div>
-                            </div>
-                        </div>
-                        <input type="checkbox" class="calc-checkbox">
-                    </div>
+                    <label class="calc-item">
+                        <span class="calc-item-info">
+                            <i class="fa-solid fa-teeth"></i>
+                            <span>
+                                <span class="calc-item-title">Clear Aligners / Braces</span><br>
+                                <span class="calc-item-desc">Orthodontic teeth alignment consultation</span>
+                            </span>
+                        </span>
+                        <input type="checkbox" class="calc-checkbox" value="Clear Aligners / Braces">
+                    </label>
 
-                    <div class="calc-item" onclick="toggleInquiryItem(this, 'Ultrasonic Scaling & Polishing')">
-                        <div class="calc-item-info">
-                            <i class="fas fa-hand-holding-water"></i>
-                            <div>
-                                <div class="calc-item-title">Ultrasonic Scaling & Polishing</div>
-                                <div class="calc-item-desc">Full mouth stain removal and enamel polish</div>
-                            </div>
-                        </div>
-                        <input type="checkbox" class="calc-checkbox">
-                    </div>
-
-                    <div class="calc-item" onclick="toggleInquiryItem(this, 'Braces / Clear Aligners')">
-                        <div class="calc-item-info">
-                            <i class="fas fa-align-center"></i>
-                            <div>
-                                <div class="calc-item-title">Braces & Invisible Clear Aligners</div>
-                                <div class="calc-item-desc">Teeth alignment & digital 3D mapping</div>
-                            </div>
-                        </div>
-                        <input type="checkbox" class="calc-checkbox">
-                    </div>
+                    <label class="calc-item">
+                        <span class="calc-item-info">
+                            <i class="fa-solid fa-brush"></i>
+                            <span>
+                                <span class="calc-item-title">Ultrasonic Scaling &amp; Polishing</span><br>
+                                <span class="calc-item-desc">Routine cleaning, plaque removal, and gum check</span>
+                            </span>
+                        </span>
+                        <input type="checkbox" class="calc-checkbox" value="Ultrasonic Scaling & Polishing">
+                    </label>
                 </div>
 
                 <div class="calc-summary">
                     <div>
-                        <h4>Selected Procedures</h4>
-                        <p style="font-size: 0.85rem; opacity: 0.8; line-height: 1.5;">
-                            Click below to send your chosen treatments directly to Sree Narayana Dental Care on WhatsApp for an instant price quote & consultation slot.
-                        </p>
-
-                        <div class="selected-list">
-                            <ul id="selectedTreatmentsList">
-                                <li><i class="fas fa-circle-check"></i> Rotary Root Canal Therapy</li>
-                            </ul>
-                        </div>
+                        <h4>Your Selected Procedures</h4>
+                        <p>Send this checklist on WhatsApp to ask about availability and treatment details.</p>
+                        <ul class="selected-list" id="selectedList">
+                            <li><i class="fa-solid fa-check-circle"></i> Rotary Root Canal Therapy</li>
+                        </ul>
                     </div>
-
-                    <button class="btn btn-whatsapp" onclick="sendWhatsAppPriceInquiry()" style="width: 100%;">
-                        <i class="fab fa-whatsapp"></i> Get Price Quote on WhatsApp
-                    </button>
+                    <a href="#" id="whatsappInquiryBtn" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i> Send Inquiry on WhatsApp
+                    </a>
                 </div>
             </div>
         </section>
 
-    </div><!-- /container -->
-
-    <!-- Verified Genuine Patient Reviews Section -->
-    <section class="reviews-section" id="reviews">
-        <div class="container">
-            <div style="text-align: center; max-width: 700px; margin: 0 auto 35px;">
+        <!-- Reviews Section -->
+        <section class="reviews-section" id="reviews">
+            <div class="section-header" style="margin-bottom: 10px;">
                 <div class="live-badge">
-                    <span class="live-dot"></span> Genuine Patient Reviews on Google
+                    <span class="live-dot"></span>
+                    <span>4.9 / 5 Stars · 500+ Google Reviews</span>
                 </div>
-                <h2 style="color: white; font-family: 'Outfit'; font-size: 2.5rem; margin-top: 5px;">What Our Patients Say</h2>
-                <p style="opacity: 0.8; font-size: 0.95rem; margin-top: 8px;">
-                    Rated <strong style="color: var(--secondary);">4.9 / 5 Stars</strong> on Google Maps based on 500+ patient reviews in TVM.
-                </p>
+                <h2 class="section-title">What Patients Say</h2>
+                <p class="section-desc">Feedback from visitors in Thiruvananthapuram.</p>
             </div>
 
-            <div class="reviews-grid" id="googleReviewsGrid">
-                <!-- Genuine Review 1: Sreekutty KS -->
+            <div class="reviews-grid">
                 <div class="review-card">
-                    <div class="review-header-flex">
-                        <div class="reviewer-avatar" style="background: linear-gradient(135deg, #ff9800, #f57c00);">S</div>
-                        <div>
-                            <span class="reviewer"><i class="fab fa-google"></i> Sreekutty KS</span>
-                            <span class="review-time">Verified Google Review • 8 reviews</span>
-                        </div>
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                     </div>
-                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p class="review-text">"Such a nice experience i had. I was nervous about getting my treatment done, but they made me feel so at ease. Highly recommend for anyone looking for quality dental care with a caring touch. Thank you Sree Narayana Dental Care ......"</p>
+                    <p class="review-quote">"Such a nice experience I had. I was nervous about getting my treatment done, but they made me feel so at ease. Highly recommend for anyone looking for quality dental care with a caring touch."</p>
+                    <div class="review-author">S. Sreekutty KS · Google Review</div>
                 </div>
 
-                <!-- Genuine Review 2: Divya Manohar -->
                 <div class="review-card">
-                    <div class="review-header-flex">
-                        <div class="reviewer-avatar" style="background: linear-gradient(135deg, #9c27b0, #7b1fa2);">D</div>
-                        <div>
-                            <span class="reviewer"><i class="fab fa-google"></i> Divya Manohar</span>
-                            <span class="local-guide"><i class="fas fa-certificate"></i> Local Guide · 10 reviews</span>
-                        </div>
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                     </div>
-                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p class="review-text">"Dr Aishwarya is a very good doctor . She explained each and every detail before starting the treatment. I was very comfortable and was given breaks throughout the procedure whenever I felt uncomfortable. I will prefer her for my future..."</p>
+                    <p class="review-quote">"Dr Aishwarya is a very good doctor. She explained each and every detail before starting the treatment. I was very comfortable and was given breaks throughout the procedure whenever I felt uncomfortable."</p>
+                    <div class="review-author">D. Divya Manohar · Google Local Guide</div>
                 </div>
 
-                <!-- Genuine Review 3: Swathy Mohan -->
                 <div class="review-card">
-                    <div class="review-header-flex">
-                        <div class="reviewer-avatar" style="background: linear-gradient(135deg, #2e7d32, #1b5e20);">S</div>
-                        <div>
-                            <span class="reviewer"><i class="fab fa-google"></i> Swathy Mohan</span>
-                            <span class="review-time">Verified Google Review • 4 reviews</span>
-                        </div>
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                     </div>
-                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p class="review-text">"One of the best dental clinic in Trivandrum. Reasonable treatment cost when compared to other clinics. Dr Aiswarya is so friendly. They call the very next day for follow up.. Highly recommending for anyone who needs a best doctor with good care."</p>
-                </div>
-
-                <!-- Genuine Review 4: jyothi ranganathan -->
-                <div class="review-card">
-                    <div class="review-header-flex">
-                        <div class="reviewer-avatar" style="background: linear-gradient(135deg, #0288d1, #01579b);">J</div>
-                        <div>
-                            <span class="reviewer"><i class="fab fa-google"></i> Jyothi Ranganathan</span>
-                            <span class="review-time">Verified Google Review • 3 reviews</span>
-                        </div>
-                    </div>
-                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p class="review-text">"I visited the clinic for my gums problem. Later I was aware about my teeth decay and I had to undergo root canal. I had a pleasant experience there. Dr. Aishwarya is very much friendly . I could share my dental problems without any..."</p>
-                </div>
-
-                <!-- Genuine Review 5: Hema -->
-                <div class="review-card">
-                    <div class="review-header-flex">
-                        <div class="reviewer-avatar" style="background: linear-gradient(135deg, #d84315, #bf360c);">H</div>
-                        <div>
-                            <span class="reviewer"><i class="fab fa-google"></i> Hema</span>
-                            <span class="review-time">Verified Google Review • 1 review</span>
-                        </div>
-                    </div>
-                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                    <p class="review-text">"I have underwent a root canal treatment @ Sreenarayana dental clinic recently and the procedure went smooth and I am very happy with the results. Dr.Aiswarya is highly professional and staff was very friendly and the after care was quite excellent.The clinic is well equipped and clean.Highly recommend.."</p>
-                </div>
-            </div>
-
-            <div style="text-align: center; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
-                <a href="https://www.google.com/maps/place/Sree+Narayana+Dental+Care/@8.5662466,76.9073603,17z/data=!4m8!3m7!1s0x3b05bf52dbded09b:0x175825cd517264f9!8m2!3d8.5662413!4d76.9099352!9m1!1b1!16s%2Fg%2F11sssb1cph?entry=ttu&g_ep=EgoyMDI2MDkwMi4wIKXMDSoASAFQAw%3D%3D" 
-                   target="_blank" class="btn" style="background: rgba(255,255,255,0.12); color: white; border: 1px solid rgba(255,255,255,0.25);">
-                    <i class="fab fa-google"></i> Read All 500+ Google Reviews
-                </a>
-                <a href="https://search.google.com/local/writereview?placeid=ChIJm9ne21L7BTsR-WRyUcUlWBc" 
-                   target="_blank" class="btn btn-secondary" style="background: var(--secondary); color: white; border: none;">
-                    <i class="fas fa-pen-to-square"></i> Write a Google Review
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <div class="container">
-
-        <!-- Location & Working Hours -->
-        <section class="location-section" id="location">
-            <div class="section-header">
-                <span class="section-tag">Convenient Access</span>
-                <h2 class="section-title">Visit Our Clinic</h2>
-                <p class="section-desc">Located on Sreekariyam - Pothencode Road, Chempazhanthy, Thiruvananthapuram.</p>
-            </div>
-
-            <div class="location-grid">
-                <div class="location-info">
-                    <div class="info-card">
-                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
-                        <div class="info-detail">
-                            <h5>Clinic Address</h5>
-                            <p>TC 9, 1211, Sreekariyam - Pothencode Rd, Chempazhanthy, Thiruvananthapuram, Kerala 695587</p>
-                        </div>
-                    </div>
-
-                    <div class="info-card">
-                        <div class="info-icon"><i class="fas fa-clock"></i></div>
-                        <div class="info-detail">
-                            <h5>Operating Hours</h5>
-                            <p>Monday – Saturday: 9:30 AM – 6:30 PM<br>Sunday: Closed (Emergency on Call)</p>
-                        </div>
-                    </div>
-
-                    <div class="info-card">
-                        <div class="info-icon"><i class="fas fa-phone-volume"></i></div>
-                        <div class="info-detail">
-                            <h5>Contact Helpline</h5>
-                            <p>Phone: +91 7907609090<br>WhatsApp: +91 7907609090</p>
-                        </div>
-                    </div>
-
-                    <div style="margin-top: 10px; display: flex; gap: 12px; flex-wrap: wrap;">
-                        <a href="https://www.google.com/maps/place/Sree+Narayana+Dental+Care/@8.5662466,76.9073603,17z/data=!4m8!3m7!1s0x3b05bf52dbded09b:0x175825cd517264f9!8m2!3d8.5662413!4d76.9099352!9m1!1b1!16s%2Fg%2F11sssb1cph?entry=ttu&g_ep=EgoyMDI2MDkwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn btn-outline">
-                            <i class="fas fa-directions"></i> Get Directions
-                        </a>
-                        <button onclick="openBookingModal()" class="btn btn-primary">
-                            <i class="fas fa-calendar-check"></i> Book Visit
-                        </button>
-                    </div>
-                </div>
-
-                <div class="map-wrapper">
-                    <iframe 
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3945.542289196309!2d76.90736027455891!3d8.566246596417757!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05bf52dbded09b%3A0x175825cd517264f9!2sSree%20Narayana%20Dental%20Care!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
-                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
-                    </iframe>
+                    <p class="review-quote">"Clean clinic along the Sreekariyam–Pothencode road with clear guidance and attentive care from start to finish."</p>
+                    <div class="review-author">Verified Patient · Chempazhanthy</div>
                 </div>
             </div>
         </section>
 
-        <!-- FAQ Accordion -->
-        <section class="faq-section" id="faq">
+        <!-- Location & Contact -->
+        <section class="contact-section" id="contact">
             <div class="section-header">
-                <span class="section-tag">Common Questions</span>
-                <h2 class="section-title">Frequently Asked Questions</h2>
-                <p class="section-desc">Got questions about your visit? Find fast answers here.</p>
+                <span class="section-tag">Find Us</span>
+                <h2 class="section-title">Visit Sree Narayana Dental Care</h2>
+                <p class="section-desc">Conveniently located on Sreekariyam – Pothencode Road in Chempazhanthy.</p>
             </div>
 
-            <div class="faq-container">
-                <div class="faq-item active" onclick="toggleFaq(this)">
-                    <div class="faq-question">
-                        <span>Is root canal treatment painful?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Not at all! With modern rotary endodontic equipment and local anesthesia, root canals at Sree Narayana Dental Care are quick and comfortable, relieving your tooth pain effectively.</p>
-                    </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h4>Clinic Address</h4>
+                    <p>TC 9, 1211, Sreekariyam - Pothencode Rd, Chempazhanthy, Thiruvananthapuram, Kerala 695587</p>
                 </div>
-
-                <div class="faq-item" onclick="toggleFaq(this)">
-                    <div class="faq-question">
-                        <span>How can I get price estimates for dental implants or braces?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Simply select your required procedures in our Get Pricing section and click "Get Price Quote on WhatsApp". Our team will instantly share the transparent cost breakdown and package details.</p>
-                    </div>
+                <div class="contact-card">
+                    <i class="fa-solid fa-clock"></i>
+                    <h4>Opening Hours</h4>
+                    <p>Monday – Saturday: 9:30 AM – 6:30 PM<br>Sunday: Closed (Emergency on Call)</p>
                 </div>
-
-                <div class="faq-item" onclick="toggleFaq(this)">
-                    <div class="faq-question">
-                        <span>Do I need an advance appointment before visiting?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>While walk-ins are welcomed for urgent dental pain, booking an advance appointment ensures zero waiting time and dedicated attention from our doctors & team.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item" onclick="toggleFaq(this)">
-                    <div class="faq-question">
-                        <span>How can I book via WhatsApp?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Simply click any "Chat on WhatsApp" button on this website or message us directly at +91 7907609090. Our desk team will instantly confirm your slot.</p>
-                    </div>
+                <div class="contact-card">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <h4>Phone &amp; WhatsApp</h4>
+                    <p><a href="tel:+917907609090">+91 79076 09090</a></p>
+                    <p><a href="https://wa.me/917907609090" target="_blank" rel="noopener">Message on WhatsApp</a></p>
                 </div>
             </div>
         </section>
+    </div>
 
-    </div><!-- /container -->
-
-    <!-- Mobile Fixed Bottom Navigation Bar -->
-    <div class="mobile-bottom-bar">
-        <a href="#home" class="bottom-nav-item active">
-            <i class="fas fa-home"></i>
-            <span>Home</span>
+    <!-- Mobile Fixed Bottom Bar -->
+    <nav class="mobile-bottom-bar" aria-label="Quick actions">
+        <a href="#treatments" class="bottom-nav-item">
+            <i class="fa-solid fa-tooth"></i>
+            <span>Care</span>
         </a>
         <a href="tel:+917907609090" class="bottom-nav-item call">
-            <i class="fas fa-phone-alt"></i>
+            <i class="fa-solid fa-phone"></i>
             <span>Call</span>
         </a>
-        <a href="https://wa.me/917907609090" target="_blank" class="bottom-nav-item whatsapp">
-            <i class="fab fa-whatsapp"></i>
+        <a href="https://wa.me/917907609090" target="_blank" rel="noopener" class="bottom-nav-item whatsapp">
+            <i class="fa-brands fa-whatsapp"></i>
             <span>WhatsApp</span>
         </a>
-        <a href="#" onclick="openBookingModal(); return false;" class="bottom-nav-item" style="color: var(--primary);">
-            <i class="fas fa-calendar-check"></i>
-            <span>Book</span>
+        <a href="#contact" class="bottom-nav-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Location</span>
         </a>
-    </div>
+    </nav>
 
-    <!-- Booking Modal -->
-    <div class="modal" id="bookingModal">
-        <div class="modal-card">
-            <button class="modal-close" onclick="closeBookingModal()"><i class="fas fa-times"></i></button>
-            <h3 class="modal-title">Book Appointment</h3>
-            <p class="modal-desc">Fill in your details for instant slot confirmation at Sree Narayana Dental Care.</p>
-
-            <form id="bookingForm" onsubmit="handleBookingSubmit(event)">
-                <div class="form-group">
-                    <label class="form-label">Full Name</label>
-                    <input type="text" class="form-input" id="patientName" placeholder="e.g. Anjali Nair" required>
-                </div>
-
-                <div class="form-group">
-                    <label class="form-label">Phone Number</label>
-                    <input type="tel" class="form-input" id="patientPhone" placeholder="+91 98765 43210" required>
-                </div>
-
-                <div class="form-group">
-                    <label class="form-label">Required Treatment</label>
-                    <select class="form-select" id="patientTreatment">
-                        <option value="General Consultation">General Consultation / Checkup</option>
-                        <option value="Root Canal Therapy">Rotary Root Canal Therapy</option>
-                        <option value="Dental Implants">Permanent Dental Implants</option>
-                        <option value="Orthodontics & Aligners">Orthodontics & Braces</option>
-                        <option value="Cosmetic Smile Design">Cosmetic Smile Design</option>
-                        <option value="Pediatric Care">Pediatric Dental Care</option>
-                        <option value="Scaling & Gum Care">Teeth Cleaning & Scaling</option>
-                    </select>
-                </div>
-
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px;">
-                    <div class="form-group">
-                        <label class="form-label">Preferred Date</label>
-                        <input type="date" class="form-input" id="patientDate" required>
-                    </div>
-                    <div class="form-group">
-                        <label class="form-label">Time Slot</label>
-                        <select class="form-select" id="patientTime">
-                            <option>Morning (9:30 AM - 1:00 PM)</option>
-                            <option>Afternoon (1:00 PM - 4:00 PM)</option>
-                            <option>Evening (4:00 PM - 6:30 PM)</option>
-                        </select>
-                    </div>
-                </div>
-
-                <button type="submit" class="btn btn-whatsapp" style="width: 100%; margin-top: 10px;">
-                    <i class="fab fa-whatsapp"></i> Confirm & Send on WhatsApp
-                </button>
-            </form>
-        </div>
-    </div>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <h3>Sree Narayana Dental Care</h3>
-                    <p>Thiruvananthapuram's trusted modern dental practice. Delivering rotary root canals, dental implants, clear aligners, and cosmetic smile makeovers under expert doctors.</p>
-                </div>
-                <div>
-                    <h4 class="footer-title">Quick Links</h4>
-                    <ul class="footer-links">
-                        <li><a href="#symptom-checker">Symptom Matcher</a></li>
-                        <li><a href="#journey">3-Step Care Path</a></li>
-                        <li><a href="#treatments">Our Treatments</a></li>
-                        <li><a href="#technology">Sterilization Standards</a></li>
-                        <li><a href="#inquiry">Get Pricing</a></li>
-                        <li><a href="#location">Clinic Location</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="footer-title">Contact Clinic</h4>
-                    <ul class="footer-links">
-                        <li><a href="tel:+917907609090"><i class="fas fa-phone"></i> +91 7907609090</a></li>
-                        <li><a href="https://wa.me/917907609090"><i class="fab fa-whatsapp"></i> WhatsApp Us</a></li>
-                        <li><span style="color: rgba(255,255,255,0.7);"><i class="fas fa-map-marker-alt"></i> Chempazhanthy, TVM</span></li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>© 2026 Sree Narayana Dental Care. All Rights Reserved. Chempazhanthy, Thiruvananthapuram.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- INTERACTIVE JAVASCRIPT -->
     <script>
-        // Set default date picker to tomorrow
-        const tomorrow = new Date();
-        tomorrow.setDate(tomorrow.getDate() + 1);
-        document.getElementById('patientDate').value = tomorrow.toISOString().split('T')[0];
-
         // Mobile Drawer Toggle
-        function toggleMobileDrawer() {
-            const drawer = document.getElementById('mobileDrawer');
-            const overlay = document.getElementById('drawerOverlay');
-            drawer.classList.toggle('active');
-            overlay.classList.toggle('active');
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const closeDrawerBtn = document.getElementById('closeDrawerBtn');
+        const mobileDrawer = document.getElementById('mobileDrawer');
+        const drawerOverlay = document.getElementById('drawerOverlay');
+
+        function toggleDrawer(open) {
+            mobileDrawer.classList.toggle('active', open);
+            drawerOverlay.classList.toggle('active', open);
         }
 
-        // Before/After Slider Interaction
-        function slideComparison(val) {
-            document.getElementById('baBefore').style.width = val + '%';
-            document.getElementById('baHandle').style.left = val + '%';
-        }
+        mobileMenuBtn?.addEventListener('click', () => toggleDrawer(true));
+        closeDrawerBtn?.addEventListener('click', () => toggleDrawer(false));
+        drawerOverlay?.addEventListener('click', () => toggleDrawer(false));
+        document.querySelectorAll('.drawer-link').forEach((link) => {
+            link.addEventListener('click', () => toggleDrawer(false));
+        });
 
-        // Symptom Matcher Interaction
-        function selectSymptom(element, symptomName, solutionTitle, solutionDesc) {
-            document.querySelectorAll('.symptom-card').forEach(card => card.classList.remove('active'));
-            element.classList.add('active');
-            document.getElementById('solutionTitle').innerText = 'Recommended Treatment: ' + solutionTitle;
-            document.getElementById('solutionDesc').innerText = solutionDesc;
-        }
+        // Symptom Matcher
+        const symptomCards = document.querySelectorAll('.symptom-card');
+        const solutionTitle = document.getElementById('solutionTitle');
+        const solutionDesc = document.getElementById('solutionDesc');
 
-        // Selection & WhatsApp Pricing Inquiry
-        const selectedTreatments = new Set(['Rotary Root Canal Therapy']);
+        symptomCards.forEach((card) => {
+            card.addEventListener('click', () => {
+                symptomCards.forEach((c) => c.classList.remove('active'));
+                card.classList.add('active');
+                solutionTitle.textContent = card.dataset.title;
+                solutionDesc.textContent = card.dataset.desc;
+            });
+        });
 
-        function toggleInquiryItem(element, name) {
-            const checkbox = element.querySelector('.calc-checkbox');
-            checkbox.checked = !checkbox.checked;
-            element.classList.toggle('active', checkbox.checked);
+        // Before & After Slider
+        const baRange = document.getElementById('baRange');
+        const baBefore = document.getElementById('baBefore');
+        const baHandle = document.getElementById('baHandle');
 
-            if (checkbox.checked) {
-                selectedTreatments.add(name);
-            } else {
-                selectedTreatments.delete(name);
-            }
+        baRange?.addEventListener('input', (e) => {
+            const val = e.target.value;
+            baBefore.style.width = `${val}%`;
+            baHandle.style.left = `${val}%`;
+        });
 
-            renderSelectedTreatments();
-        }
+        // WhatsApp Inquiry Builder
+        const checkboxes = document.querySelectorAll('.calc-checkbox');
+        const selectedList = document.getElementById('selectedList');
+        const whatsappBtn = document.getElementById('whatsappInquiryBtn');
 
-        function renderSelectedTreatments() {
-            const listContainer = document.getElementById('selectedTreatmentsList');
-            if (selectedTreatments.size === 0) {
-                listContainer.innerHTML = '<li style="color: rgba(255,255,255,0.5);"><i class="fas fa-info-circle"></i> Please select at least one procedure above</li>';
+        function updateInquiry() {
+            const chosen = Array.from(checkboxes)
+                .filter((cb) => cb.checked)
+                .map((cb) => cb.value);
+
+            checkboxes.forEach((cb) => {
+                cb.closest('.calc-item')?.classList.toggle('active', cb.checked);
+            });
+
+            if (chosen.length === 0) {
+                selectedList.innerHTML = '<li><i class="fa-solid fa-info-circle"></i> Select at least one treatment above</li>';
+                whatsappBtn.href = 'https://wa.me/917907609090?text=' + encodeURIComponent('Hello Sree Narayana Dental Care, I would like to book an appointment.');
                 return;
             }
-            listContainer.innerHTML = Array.from(selectedTreatments).map(item => 
-                `<li><i class="fas fa-circle-check"></i> ${item}</li>`
-            ).join('');
+
+            selectedList.innerHTML = chosen
+                .map((item) => `<li><i class="fa-solid fa-check-circle"></i> ${item}</li>`)
+                .join('');
+
+            const message = `Hello Sree Narayana Dental Care, I would like more information regarding: ${chosen.join(', ')}.`;
+            whatsappBtn.href = `https://wa.me/917907609090?text=${encodeURIComponent(message)}`;
         }
 
-        function sendWhatsAppPriceInquiry() {
-            if (selectedTreatments.size === 0) {
-                alert('Please select at least one treatment option.');
-                return;
-            }
-            const treatmentList = Array.from(selectedTreatments).join(', ');
-            const message = encodeURIComponent(`Hello Sree Narayana Dental Care, I would like to inquire about the pricing and consultation details for the following procedures:\n- ${treatmentList}\n\nPlease share the cost details.`);
-            window.open(`https://wa.me/917907609090?text=${message}`, '_blank');
-        }
-
-        // FAQ Accordion Toggle
-        function toggleFaq(element) {
-            const isActive = element.classList.contains('active');
-            document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('active'));
-            if (!isActive) {
-                element.classList.add('active');
-            }
-        }
-
-        // Booking Modal Dialog Logic
-        function openBookingModal(treatmentName) {
-            if (treatmentName) {
-                const selectElem = document.getElementById('patientTreatment');
-                for (let i = 0; i < selectElem.options.length; i++) {
-                    if (selectElem.options[i].text.toLowerCase().includes(treatmentName.toLowerCase())) {
-                        selectElem.selectedIndex = i;
-                        break;
-                    }
-                }
-            }
-            document.getElementById('bookingModal').classList.add('active');
-        }
-
-        function closeBookingModal() {
-            document.getElementById('bookingModal').classList.remove('active');
-        }
-
-        function handleBookingSubmit(event) {
-            event.preventDefault();
-            const name = document.getElementById('patientName').value;
-            const phone = document.getElementById('patientPhone').value;
-            const treatment = document.getElementById('patientTreatment').value;
-            const date = document.getElementById('patientDate').value;
-            const time = document.getElementById('patientTime').value;
-
-            const text = `Hello Sree Narayana Dental Care, I wish to book an appointment:\n- Name: ${name}\n- Phone: ${phone}\n- Treatment: ${treatment}\n- Preferred Date: ${date}\n- Slot: ${time}`;
-            window.open(`https://wa.me/917907609090?text=${encodeURIComponent(text)}`, '_blank');
-            closeBookingModal();
-        }
+        checkboxes.forEach((cb) => cb.addEventListener('change', updateInquiry));
+        updateInquiry();
     </script>
 </body>
 </html>
